@@ -68,3 +68,7 @@
 **/Templates/** linguist-vendored
 **/Theme/** linguist-vendored
 *.cshtml linguist-detectable=false
+**/material-dashboard-master/** linguist-vendored
+**/blogy-1.0.0/** linguist-vendored
+*.scss linguist-vendored
+*.html linguist-detectable=false
