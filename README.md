@@ -40,7 +40,7 @@ Proje, **Clean Code** ve **SoC (Separation of Concerns)** prensiplerine uygun ol
 
 ## 🛠️ Teknoloji Yığını (Tech Stack)
 
-* **Core Framework:** .NET 8.0 / ASP.NET Core
+* **Core Framework:** .NET 9.0 / ASP.NET Core
 * **Language:** C#
 * **Database:** MS SQL Server
 * **ORM:** Entity Framework Core (Code First Approach)
